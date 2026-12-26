@@ -1,7 +1,8 @@
 {
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "test": "node --test scripts/tests.mjs && node scripts/ui.cjs"
+    "test": "node --test scripts/tests.mjs && node scripts/ui.cjs",
+    "pages": "node scripts/pages.mjs"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.6.4",
