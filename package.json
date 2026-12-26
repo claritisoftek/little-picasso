@@ -1,0 +1,18 @@
+{
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test scripts/tests.mjs && node scripts/ui.cjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "jsdom": "31.3.0"
+  },
+  "name": "little-picasso",
+  "description": "Children’s art supply shop with age-based browsing, an interactive art studio, activity ideas and order management.",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "node": ">=24"
+  }
+}
